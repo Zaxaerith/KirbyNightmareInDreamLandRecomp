@@ -1,5 +1,19 @@
 # KirbyNightmareInDreamLandRecomp
 
+<p align="center"><img src="docs/media/banner.svg" alt="Kirby Nightmare in Dream Land Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: GBA" src="https://img.shields.io/badge/original-GBA-6552a5?style=flat-square">
+  <img alt="target: Windows x64" src="https://img.shields.io/badge/target-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/mstan/gbarecomp"><img alt="framework: GBARecomp" src="https://img.shields.io/badge/framework-GBARecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="integration license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/integration%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Experimental preview" src="https://img.shields.io/badge/status-Experimental%20preview-b38a42?style=flat-square">
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/KirbyNightmareInDreamLandRecomp/releases">Releases</a> · <a href="https://github.com/Zaxaerith/KirbyNightmareInDreamLandRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM and BIOS · See verified scope below</p>
+
+---
+
 A Windows x64 native recompilation integration for **Kirby: Nightmare in Dream Land (USA, A7KE, revision 0)**, using [GBARecomp](https://github.com/mstan/gbarecomp) and [recomp-ui](https://github.com/mstan/recomp-ui).
 
 **v0.1.0-preview — Experimental Preview.** This unofficial project is not affiliated with HAL Laboratory or Nintendo. Supply your own legally obtained ROM and GBA BIOS. Full-game compatibility is not claimed. Public integration source is provided here; the accepted binary candidate remains subject to the distribution review described in [docs/PUBLICATION.md](docs/PUBLICATION.md).
